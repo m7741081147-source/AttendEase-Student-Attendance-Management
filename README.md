@@ -49,18 +49,21 @@ StudentAttendanceManagement/
 ├── client/
 │   ├── public/
 │   └── src/
-│       ├── App.jsx
-│       ├── App.css
-│       ├── api.js
-│       ├── index.css
-│       └── main.jsx
 │
 ├── server/
 │   ├── controllers/
 │   ├── models/
 │   ├── routes/
+│   ├── .env.example
 │   └── server.js
 │
+├── screenshots/
+│   ├── dashboard.png
+│   ├── students.png
+│   ├── attendance.png
+│   └── report.png
+│
+├── README.md
 └── .gitignore
 ```
 
@@ -125,9 +128,6 @@ Open the local URL displayed by Vite in your browser.
 
 MongoDB Atlas is used to store student information and attendance records.
 
-## Screenshots
-
-Screenshots of the application will be added here.
 
 ## AI-Assisted Development
 
@@ -137,12 +137,28 @@ All generated suggestions were reviewed and tested during development.
 
 ## Code0 Extension Usage
 
-The following section will document genuine Code0 extension activities completed during development:
+The following are examples of Code0 extension activities completed during development:
 
-1. [Add actual task and outcome]
-2. [Add actual task and outcome]
-3. [Add actual task and outcome]
+1. Used Code0 to review the AttendEase project structure, backend APIs, form validations, MongoDB operations, and potential security issues. Reviewed the suggestions and checked the application during development.
+
+2. Used Code0 to get suggestions for backend security improvements, including Helmet and CORS configuration. Reviewed the proposed changes and tested the backend after applying the updates.
+
+3. Used Code0 to review attendance API error handling and suggest clearer error responses. Reviewed the suggestion and checked backend functionality during testing.
 
 ## Author
 
 Developed as a MERN Stack Student Attendance Management System project.
+
+## Screenshots
+
+### Dashboard
+![AttendEase Dashboard](screenshots/dashboard.png)
+
+### Student Management
+![Student Management](screenshots/students.png)
+
+### Attendance Management
+![Attendance Management](screenshots/attendance.png)
+
+### Attendance Report
+![Attendance Report](screenshots/report.png)
