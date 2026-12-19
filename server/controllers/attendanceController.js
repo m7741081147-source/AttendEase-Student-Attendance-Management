@@ -60,8 +60,11 @@ exports.markAttendance = async (req, res) => {
       message: "Attendance saved successfully",
     });
   } catch (error) {
+    console.error("Mark attendance error:", error);
+
     res.status(500).json({
       message: "Failed to save attendance",
+      error: process.env.NODE_ENV === "production" ? undefined : error.message,
     });
   }
 };

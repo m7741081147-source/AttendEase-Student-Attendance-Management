@@ -1,17 +1,19 @@
-
 const Student = require("../models/Student");
 const Attendance = require("../models/Attendance");
+const { body, validationResult } = require("express-validator");
 
 // Add Student
 const createStudent = async (req, res) => {
   try {
-    const { name, rollNumber, email, department, year, division } = req.body;
-
-    if (!name || !rollNumber || !email || !department || !year || !division) {
+    const errors = validationResult(req.body);
+    if (!errors.isEmpty()) {
       return res.status(400).json({
         message: "Please fill all required fields",
+        details: errors.array().map((e) => e.msg),
       });
     }
+
+    const { name, rollNumber, email, department, year, division } = req.body;
 
     const student = await Student.create({
       name,
@@ -54,6 +56,14 @@ const getStudents = async (req, res) => {
 // Update Student
 const updateStudent = async (req, res) => {
   try {
+    const errors = validationResult(req.body);
+    if (!errors.isEmpty()) {
+      return res.status(400).json({
+        message: "Invalid request body",
+        details: errors.array().map((e) => e.msg),
+      });
+    }
+
     const student = await Student.findByIdAndUpdate(
       req.params.id,
       req.body,
