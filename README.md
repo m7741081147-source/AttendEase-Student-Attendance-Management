@@ -152,13 +152,13 @@ Developed as a MERN Stack Student Attendance Management System project.
 ## Screenshots
 
 ### Dashboard
-![AttendEase Dashboard](screenshots/dashboard.png)
+![AttendEase Dashboard](screenshots/Dashboard.png)
 
 ### Student Management
-![Student Management](screenshots/students.png)
+![Student Management](screenshots/Student.png)
 
 ### Attendance Management
-![Attendance Management](screenshots/attendance.png)
+![Attendance Management](screenshots/Attendance.png)
 
 ### Attendance Report
-![Attendance Report](screenshots/report.png)
+![Attendance Report](screenshots/Report.png)
