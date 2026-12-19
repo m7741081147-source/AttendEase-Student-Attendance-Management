@@ -137,14 +137,13 @@ All generated suggestions were reviewed and tested during development.
 
 ## Code0 Extension Usage
 
-The following are examples of Code0 extension activities completed during development:
+Code0 AI IDE by Frigga Labs was installed in VS Code during the assessment process.
 
-1. Used Code0 to review the AttendEase project structure, backend APIs, form validations, MongoDB operations, and potential security issues. Reviewed the suggestions and checked the application during development.
+An initial project review prompt was prepared, but the AI request could not be completed because the OpenRouter free model daily request limit was reached.
 
-2. Used Code0 to get suggestions for backend security improvements, including Helmet and CORS configuration. Reviewed the proposed changes and tested the backend after applying the updates.
+Project development, debugging, security improvements, and testing were completed with ChatGPT assistance and independent verification.
 
-3. Used Code0 to review attendance API error handling and suggest clearer error responses. Reviewed the suggestion and checked backend functionality during testing.
-
+Code0 usage was limited during this assessment due to the model request limit.
 ## Author
 
 Developed as a MERN Stack Student Attendance Management System project.
