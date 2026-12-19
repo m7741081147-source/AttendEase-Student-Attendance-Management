@@ -162,3 +162,9 @@ Developed as a MERN Stack Student Attendance Management System project.
 
 ### Attendance Report
 ![Attendance Report](screenshots/Report.png)
+
+## Known Limitations
+
+- User authentication and role-based access are not currently implemented.
+- The application requires a running backend server and MongoDB connection.
+- The application is designed for basic student attendance management and may require additional features for large-scale institutional use.
